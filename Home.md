@@ -6,6 +6,7 @@ A [Kopernicus](http://forum.kerbalspaceprogram.com/threads/114649) planet.
 Asclepius is a small, sandy, and fissured world, possessing a very thin oxygen atmosphere that only gets thick enough for planes to fly (or chutes to work) deep in the canyons!  
 ### Orbital information  
 * Asclepius orbits between Kerbin and Duna.  
+* Has 0° inclination. (same plane as Kerbin)
 * The optimum transfer angle is 24 degrees.  
 * First departure window happens about 121 days into the stock game.  
 * A skilled pilot can get an Asclepius intercept for 960 Δ/v from LKO.  
