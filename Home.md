@@ -11,5 +11,7 @@ Asclepius is a small, sandy, and fissured world, possessing a very thin oxygen a
 ![Δ/v chart](http://i.imgur.com/Fd41d9Z.png)
 
 ### Atmosphere information  
-The atmosphere on Asclepius starts at 22000m.  It is very thin to begin with, but suddenly gets thicker at about 4000m.  It contains oxygen, and jet engines will work in the thick parts of the atmosphere.  
+* The atmosphere on Asclepius starts at 22000m.  
+* Very thin to begin with, but suddenly gets thicker at about 4000m.  
+* Contains oxygen, and jet engines will work in the thick parts of the atmosphere.  
 ![Atmosphere Thickness vs. Alt. compared to Kerbin, and Duna](http://i.imgur.com/M0KV7LL.png)
