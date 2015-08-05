@@ -17,4 +17,7 @@ Meant to be an easy to get to and fun planet to liven up the early game. Science
 * The atmosphere on Asclepius starts at 22000m.  
 * Very thin to begin with, but suddenly gets thicker at about 4000m.  
 * Contains oxygen, and jet engines will work in the thick parts of the atmosphere.  
-![Atmosphere Thickness vs. Alt. compared to Kerbin, and Duna](http://i.imgur.com/M0KV7LL.png)
+![Atmosphere Thickness vs. Alt. compared to Kerbin, and Duna](http://i.imgur.com/M0KV7LL.png)  
+
+### Biomes
+![Asclepius Biome Map](https://i.imgur.com/6B5SQmYh.jpg)
