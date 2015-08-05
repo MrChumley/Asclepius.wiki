@@ -27,6 +27,6 @@ Meant to be an easy to get to and fun planet to liven up the early game. Science
 2 Green- Minor Cracks  
 3 Blue - Major Cracks  
 4 Light Blue - Gooba Flats  
-5 Black - Mount Mycraft  
+5 Black - Mount Mycraft (Microbiome NE of Gooba Flats)  
 6 Yellow - North Pole Hole  
 7 Magenta - South Pole Hole  
