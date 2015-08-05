@@ -11,6 +11,7 @@ Meant to be an easy to get to and fun planet to liven up the early game. Science
 * The optimum transfer angle is 24 degrees.  
 * First departure window happens about 121 days into the stock game.  
 * A skilled pilot can get an Asclepius intercept for 960 Δ/v from LKO.  
+* Escape velocity is 1337 m/s.
 ![Δ/v chart](http://i.imgur.com/Fd41d9Z.png)
 
 ### Atmosphere information  
