@@ -23,8 +23,8 @@ Meant to be an easy to get to and fun planet to liven up the early game. Science
 ![Asclepius Biome Map](https://i.imgur.com/6B5SQmYh.jpg)  
 
 1 Red- Dunes  
-2 Blue- Minor Cracks  
-3 Green - Major Cracks  
+2 Green- Minor Cracks  
+3 Blue - Major Cracks  
 4 Light Blue - Gooba Flats  
 5 Black - Mount Mycraft  
 6 Yellow - North Pole Hole  
