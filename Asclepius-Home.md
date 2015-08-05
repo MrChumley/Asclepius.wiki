@@ -2,7 +2,12 @@
 ![Asclepius](https://i.imgur.com/N7XXosdl.png)   
 
 ***
+## Asclepius
+Asclepius is a small, sandy, and fissured world, possessing a very thin oxygen atmosphere that only gets thick enough for planes to fly (or chutes to work) deep in the canyons!  
+### Orbital information  
+Asclepius orbits between Kerbin and Duna.  The transfer angle is about 21 degrees, and the first departure window happens about 121 days into the stock game.  A skilled pilot can get an Asclepius intercept for 960 Δ/v from LKO.  
+![Δ/v chart](http://i.imgur.com/Fd41d9Z.png)
 
-## Contents:
-### Atmosphere information
-### Orbit information
+### Atmosphere information  
+The atmosphere on Asclepius starts at 22000m.  It is very thin to begin with, but suddenly gets thicker at about 4000m.  It contains oxygen, and jet engines will work in the thick parts of the atmosphere.  
+![Atmosphere Thickness vs. Alt. compared to Kerbin, and Duna](http://i.imgur.com/M0KV7LL.png)
