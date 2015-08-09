@@ -43,6 +43,9 @@ Meant to be an easy to get to and fun planet to liven up the early game. Science
 Kruel is Asclepius' lone moon.  It is very mountainous.  
   
 ###Kruel Orbital Information
+* Tidally locked (one side always faces Asclepius)  
+* Inclination = 4.485º  
+* Eccentricity = 0.331998
 * From 50Km Asclepius orbit to Kruel 25km intercept = 253 Δ/v  
 * Circularization burn for 25km Kruel orbit = 122 Δ/v  
 * Landing from 25km Kruel orbit = 200 Δ/v  
