@@ -14,6 +14,7 @@ Meant to be an easy to get to and fun planet to liven up the early game. Science
 * A skilled pilot can get an Asclepius intercept for 970 Δ/v from low kerbin orbit(LKO).  
 * Circularization @ 50km into Asclepius orbit = 440 Δ/v (without aerobrake)  
 * Ascent from Asclepius sea level to 50 Km orbit = 1355 Δ/v  
+* Transfer from 50k Asclepius orbit to Kerbin intercept = 425 Δ/v  
 * Orbital velocity @ 50 Km = 853.2 m/s.
 * Escape velocity = 1337 m/s.
 ![Δ/v chart](http://i.imgur.com/Fd41d9Z.png)
