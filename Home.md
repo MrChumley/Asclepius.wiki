@@ -8,10 +8,14 @@ Meant to be an easy to get to and fun planet to liven up the early game. Science
 ### Orbital information  
 * Asclepius orbits between Kerbin and Duna.  
 * Has 0° inclination. (same plane as Kerbin)
-* The optimum transfer angle is 24 degrees.  
+* The optimum transfer angle from Kerbin to Asclepius is 23.2 degrees.  
+* The optimum transfer angle from Asclepius to Kerbin is -29.5 degrees.  
 * First departure window happens about 121 days into the stock game.  
-* A skilled pilot can get an Asclepius intercept for 960 Δ/v from LKO.  
-* Escape velocity is 1337 m/s.
+* A skilled pilot can get an Asclepius intercept for 970 Δ/v from low kerbin orbit(LKO).  
+* Circularization @ 50km into Asclepius orbit = 440 Δ/v (without aerobrake)  
+* Ascent from Asclepius sea level to 50 Km orbit = 1355 Δ/v  
+* Orbital velocity @ 50 Km = 853.2 m/s.
+* Escape velocity = 1337 m/s.
 ![Δ/v chart](http://i.imgur.com/Fd41d9Z.png)
 
 ### Atmosphere information  
