@@ -5,7 +5,7 @@ A [Kopernicus](http://forum.kerbalspaceprogram.com/threads/114649) planet.
 ## Asclepius
 Asclepius is a small, sandy, and fissured world, possessing a very thin oxygen atmosphere that only gets thick enough for planes to fly (or chutes to work) deep in the canyons!  
 Meant to be an easy to get to and fun planet to liven up the early game. Science values reflect that, and are low compared to other planets.  
-![Asclepius Stats]((http://i.imgur.com/YPsLPVz.jpg)) 
+![Asclepius Stats](http://i.imgur.com/YPsLPVz.jpg)
   
 ###Asclepius  Orbital information  
 * Asclepius orbits between Kerbin and Duna.  
